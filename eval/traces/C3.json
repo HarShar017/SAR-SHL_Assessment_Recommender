@@ -1,0 +1,52 @@
+{
+  "trace_id": "C3",
+  "persona": "TBD",
+  "ground_truth": [
+    "SVAR Spoken English (US) (New)",
+    "Contact Center Call Simulation (New)",
+    "Entry Level Customer Serv - Retail & Contact Center",
+    "Customer Service Phone Simulation"
+  ],
+  "conversation": [
+    {
+      "role": "user",
+      "content": "We're screening 500 entry-level contact centre agents. Inbound calls, customer service focus. What should we use?"
+    },
+    {
+      "role": "assistant",
+      "content": "Before I shape the stack — what language are the calls in? That drives which spoken-language screen we use."
+    },
+    {
+      "role": "user",
+      "content": "English."
+    },
+    {
+      "role": "assistant",
+      "content": "SVAR has four English variants in the catalog: US, UK, Australian, and Indian accent. The choice matters because the screen is calibrated for the accent your callers will hear. Which fits your operation?"
+    },
+    {
+      "role": "user",
+      "content": "US."
+    },
+    {
+      "role": "assistant",
+      "content": "For high-volume entry-level contact centre screening in English US, the right stack layers a spoken language screen, a simulation, and a behavioural fit component:\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | SVAR Spoken English (US) (New) | K | Simulations | - | English (USA) | <https://www.shl.com/products/product-catalog/view/svar-spoken-english-us-new/> |\n| 2 | Contact Center Call Simulation (New) | S | Simulations | 15 minutes | English (USA) | <https://www.shl.com/products/product-catalog/view/contact-center-call-simulation-new/> |\n| 3 | Entry Level Customer Serv - Retail & Contact Center | P,C | Personality & Behavior, Competencies | 19 minutes | Latin American Spanish, German, French, Chinese Simplified _(+10 more)_ | <https://www.shl.com/products/product-catalog/view/entry-level-customer-serv-retail-and-contact-center/> |\n| 4 | Customer Service Phone Simulation | B,S | Biodata & Situational Judgment, Simulations | 20 minutes | French (Canada), Portuguese (Brazil), Dutch, Italian _(+7 more)_ | <https://www.shl.com/products/product-catalog/view/customer-service-phone-simulation/> |"
+    },
+    {
+      "role": "user",
+      "content": "Is the Contact Center Call Simulation different from the Customer Service Phone Simulation?"
+    },
+    {
+      "role": "assistant",
+      "content": "Yes — distinct products. The Customer Service Phone Simulation is an older bundled solution (B, P, S) combining personality, behaviour, and simulation in one package. The Contact Center Call Simulation (New) is a standalone, newer simulation focused purely on the in-call interaction. Many clients use the new simulation for volume screening and the older solution for finalist-stage depth."
+    },
+    {
+      "role": "user",
+      "content": "Perfect — new simulation for volume, old solution for finalists. Confirmed."
+    },
+    {
+      "role": "assistant",
+      "content": "Good two-stage design.\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | SVAR Spoken English (US) (New) | K | Simulations | - | English (USA) | <https://www.shl.com/products/product-catalog/view/svar-spoken-english-us-new/> |\n| 2 | Contact Center Call Simulation (New) | S | Simulations | 15 minutes | English (USA) | <https://www.shl.com/products/product-catalog/view/contact-center-call-simulation-new/> |\n| 3 | Entry Level Customer Serv - Retail & Contact Center | P,C | Personality & Behavior, Competencies | 19 minutes | Latin American Spanish, German, French, Chinese Simplified _(+10 more)_ | <https://www.shl.com/products/product-catalog/view/entry-level-customer-serv-retail-and-contact-center/> |\n| 4 | Customer Service Phone Simulation | B,S | Biodata & Situational Judgment, Simulations | 20 minutes | French (Canada), Portuguese (Brazil), Dutch, Italian _(+7 more)_ | <https://www.shl.com/products/product-catalog/view/customer-service-phone-simulation/> |"
+    }
+  ]
+}

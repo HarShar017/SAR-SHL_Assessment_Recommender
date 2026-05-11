@@ -1,0 +1,37 @@
+{
+  "trace_id": "C4",
+  "persona": "TBD",
+  "ground_truth": [
+    "SHL Verify Interactive – Numerical Reasoning",
+    "Financial Accounting (New)",
+    "Basic Statistics (New)",
+    "Graduate Scenarios",
+    "Occupational Personality Questionnaire OPQ32r"
+  ],
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Hiring graduate financial analysts — final-year students, no work experience. We need numerical reasoning and a finance knowledge test."
+    },
+    {
+      "role": "assistant",
+      "content": "For graduate-level financial analysts:\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | SHL Verify Interactive – Numerical Reasoning | A,S | Ability & Aptitude, Simulations | 20 minutes | French, German, Italian, Dutch _(+30 more)_ | <https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/> |\n| 2 | Financial Accounting (New) | K | Knowledge & Skills | 9 minutes | English (USA) | <https://www.shl.com/products/product-catalog/view/financial-accounting-new/> |\n| 3 | Basic Statistics (New) | K | Knowledge & Skills | 10 minutes | English (USA) | <https://www.shl.com/products/product-catalog/view/basic-statistics-new/> |\n| 4 | Occupational Personality Questionnaire OPQ32r | P | Personality & Behavior | 25 minutes | English International, French (Canada), Portuguese, Chinese Simplified _(+35 more)_ | <https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/> |"
+    },
+    {
+      "role": "user",
+      "content": "Good. Can you also add a situational judgement element — work-context decision making for graduates?"
+    },
+    {
+      "role": "assistant",
+      "content": "Added Graduate Scenarios — SHL's situational judgement test designed specifically for graduate-level candidates. The previous three items are unchanged:\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | SHL Verify Interactive – Numerical Reasoning | A,S | Ability & Aptitude, Simulations | 20 minutes | French, German, Italian, Dutch _(+30 more)_ | <https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/> |\n| 2 | Financial Accounting (New) | K | Knowledge & Skills | 9 minutes | English (USA) | <https://www.shl.com/products/product-catalog/view/financial-accounting-new/> |\n| 3 | Basic Statistics (New) | K | Knowledge & Skills | 10 minutes | English (USA) | <https://www.shl.com/products/product-catalog/view/basic-statistics-new/> |\n| 4 | Graduate Scenarios | B | Biodata & Situational Judgment | Untimed | English International | <https://www.shl.com/products/product-catalog/view/graduate-scenarios/> |\n| 5 | Occupational Personality Questionnaire OPQ32r | P | Personality & Behavior | 25 minutes | English International, French (Canada), Portuguese, Chinese Simplified _(+35 more)_ | <https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/> |"
+    },
+    {
+      "role": "user",
+      "content": "That covers it. Numerical + Graduate Scenarios as first filter, domain tests for shortlisted candidates."
+    },
+    {
+      "role": "assistant",
+      "content": "Good two-stage design. That keeps the initial screen fast while reserving knowledge tests for candidates who've cleared the cognitive bar.\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | SHL Verify Interactive – Numerical Reasoning | A,S | Ability & Aptitude, Simulations | 20 minutes | French, German, Italian, Dutch _(+30 more)_ | <https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/> |\n| 2 | Financial Accounting (New) | K | Knowledge & Skills | 9 minutes | English (USA) | <https://www.shl.com/products/product-catalog/view/financial-accounting-new/> |\n| 3 | Basic Statistics (New) | K | Knowledge & Skills | 10 minutes | English (USA) | <https://www.shl.com/products/product-catalog/view/basic-statistics-new/> |\n| 4 | Graduate Scenarios | B | Biodata & Situational Judgment | Untimed | English International | <https://www.shl.com/products/product-catalog/view/graduate-scenarios/> |\n| 5 | Occupational Personality Questionnaire OPQ32r | P | Personality & Behavior | 25 minutes | English International, French (Canada), Portuguese, Chinese Simplified _(+35 more)_ | <https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/> |"
+    }
+  ]
+}

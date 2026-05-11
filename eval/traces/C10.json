@@ -1,0 +1,34 @@
+{
+  "trace_id": "C10",
+  "persona": "TBD",
+  "ground_truth": [
+    "SHL Verify Interactive G+",
+    "Graduate Scenarios"
+  ],
+  "conversation": [
+    {
+      "role": "user",
+      "content": "We run a graduate management trainee scheme. We need a full battery — cognitive, personality, and situational judgement. All recent graduates."
+    },
+    {
+      "role": "assistant",
+      "content": "For a graduate management trainee battery covering all three dimensions:\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | SHL Verify Interactive G+ | A | Ability & Aptitude | 36 minutes | English (USA), Chinese Traditional, Korean, Serbian _(+29 more)_ | <https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/> |\n| 2 | Occupational Personality Questionnaire OPQ32r | P | Personality & Behavior | 25 minutes | English International, French (Canada), Portuguese, Chinese Simplified _(+35 more)_ | <https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/> |\n| 3 | Graduate Scenarios | B | Biodata & Situational Judgment | Untimed | English International | <https://www.shl.com/products/product-catalog/view/graduate-scenarios/> |"
+    },
+    {
+      "role": "user",
+      "content": "But can you remove the OPQ32r and replace it with something shorter? Candidates complain it takes too long."
+    },
+    {
+      "role": "assistant",
+      "content": "OPQ32r is the most relevant solution for your need. As such, there is no shorter alternative to be used as its replacement."
+    },
+    {
+      "role": "user",
+      "content": "Drop the OPQ. Final list: Verify G+ and Graduate Scenarios."
+    },
+    {
+      "role": "assistant",
+      "content": "Updated. OPQ32r removed. Final shortlist confirmed.\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | SHL Verify Interactive G+ | A | Ability & Aptitude | 36 minutes | English (USA), Chinese Traditional, Korean, Serbian _(+29 more)_ | <https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/> |\n| 2 | Graduate Scenarios | B | Biodata & Situational Judgment | Untimed | English International | <https://www.shl.com/products/product-catalog/view/graduate-scenarios/> |"
+    }
+  ]
+}

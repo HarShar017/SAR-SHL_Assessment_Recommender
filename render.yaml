@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: shl-assessment-recommender
+    runtime: python
+    buildCommand: >-
+      pip install -r requirements.txt &&
+      python preprocess.py &&
+      python build_index.py
+    startCommand: "uvicorn main:app --host 0.0.0.0 --port $PORT"
+    healthCheckPath: /health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false

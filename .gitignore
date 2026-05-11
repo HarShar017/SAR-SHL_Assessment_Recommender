@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+catalog.index
+catalog_items.pkl
+shl_product_catalog.json
+eval/results.json
+.venv/
+venv/
+*.egg-info/
+.env.example

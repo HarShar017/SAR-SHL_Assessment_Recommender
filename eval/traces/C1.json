@@ -1,0 +1,43 @@
+{
+  "trace_id": "C1",
+  "persona": "TBD",
+  "ground_truth": [
+    "Occupational Personality Questionnaire OPQ32r",
+    "OPQ Universal Competency Report 2.0",
+    "OPQ Leadership Report"
+  ],
+  "conversation": [
+    {
+      "role": "user",
+      "content": "We need a solution for senior leadership."
+    },
+    {
+      "role": "assistant",
+      "content": "Happy to help narrow that down. Who is this meant for?"
+    },
+    {
+      "role": "user",
+      "content": "The pool consists of CXOs, director-level postions; people with more than 15 years of experience."
+    },
+    {
+      "role": "assistant",
+      "content": "For such roles, the OPQ32r is the right instrument — it measures 32 workplace behaviour dimensions including strategic thinking, influencing style, and leadership. One question before I commit to a report format:is this for a newly created position, or developmental feedback for an executive already in role?"
+    },
+    {
+      "role": "user",
+      "content": "Selection — comparing candidates against a leadership benchmark."
+    },
+    {
+      "role": "assistant",
+      "content": "For selection with a leadership benchmark, the instrument plus two relevant report formats:\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | Occupational Personality Questionnaire OPQ32r | P | Personality & Behavior | 25 minutes | English International, French (Canada), Portuguese, Chinese Simplified _(+35 more)_ | <https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/> |\n| 2 | OPQ Universal Competency Report 2.0 | P | Personality & Behavior | — | — | <https://www.shl.com/products/product-catalog/view/opq-universal-competency-report-2-0/> |\n| 3 | OPQ Leadership Report | P | Personality & Behavior | — | Dutch, English International, English (USA), Romanian _(+10 more)_ | <https://www.shl.com/products/product-catalog/view/opq-leadership-report/> |"
+    },
+    {
+      "role": "user",
+      "content": "Perfect, that's what we need."
+    },
+    {
+      "role": "assistant",
+      "content": "The OPQ32r is what your candidates complete — the UCF and Leadership Reports are the outputs you receive, both runnable from a single administration.\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | Occupational Personality Questionnaire OPQ32r | P | Personality & Behavior | 25 minutes | English International, French (Canada), Portuguese, Chinese Simplified _(+35 more)_ | <https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/> |\n| 2 | OPQ Universal Competency Report 2.0 | P | Personality & Behavior | — | — | <https://www.shl.com/products/product-catalog/view/opq-universal-competency-report-2-0/> |\n| 3 | OPQ Leadership Report | P | Personality & Behavior | — | Dutch, English International, English (USA), Romanian _(+10 more)_ | <https://www.shl.com/products/product-catalog/view/opq-leadership-report/> |"
+    }
+  ]
+}
